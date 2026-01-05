@@ -47,7 +47,7 @@ export async function POST(req: Request) {
         title,
         content,
         summary,
-        userId: dbUser.id,
+        userId: dbUser?.id,
       },
     });
 
